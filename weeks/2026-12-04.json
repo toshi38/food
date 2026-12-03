@@ -1,0 +1,822 @@
+{
+  "pickup": "2026-12-04",
+  "dishes": [
+    {
+      "name": "Bò kho: Vietnamese star anise beef stew with carrots and rice",
+      "portions": 6,
+      "recipe": {
+        "name": "Bò kho: Vietnamese star anise beef stew with carrots and rice",
+        "servings": 6,
+        "summary": "Fragrant Vietnamese beef stew with star anise, ginger and carrots",
+        "equipment": [
+          "large heavy pot",
+          "saucepan with lid"
+        ],
+        "ingredients": [
+          {
+            "id": "beef",
+            "name": "beef chuck, högrev",
+            "qty": 1000,
+            "unit": "g",
+            "prep": "in 4 cm cubes"
+          },
+          {
+            "id": "onion",
+            "name": "yellow onions",
+            "qty": 3,
+            "prep": "chopped"
+          },
+          {
+            "id": "garlic",
+            "name": "garlic cloves",
+            "qty": 5,
+            "prep": "grated",
+            "fromPantry": true
+          },
+          {
+            "id": "ginger",
+            "name": "fresh ginger",
+            "qty": 40,
+            "unit": "g",
+            "prep": "grated"
+          },
+          {
+            "id": "tomato-paste",
+            "name": "tomato paste",
+            "qty": 3,
+            "unit": "tbsp"
+          },
+          {
+            "id": "anise",
+            "name": "star anise",
+            "qty": 4
+          },
+          {
+            "id": "cinnamon",
+            "name": "cinnamon stick",
+            "qty": 1
+          },
+          {
+            "id": "paprika",
+            "name": "paprika powder",
+            "qty": 2,
+            "unit": "tbsp",
+            "fromPantry": true
+          },
+          {
+            "id": "fish-sauce",
+            "name": "fish sauce",
+            "qty": 3,
+            "unit": "tbsp"
+          },
+          {
+            "id": "soy",
+            "name": "Mrs Chang soy sauce",
+            "qty": 2,
+            "unit": "tbsp",
+            "fromPantry": true
+          },
+          {
+            "id": "carrot",
+            "name": "carrots",
+            "qty": 800,
+            "unit": "g",
+            "prep": "in 3 cm chunks"
+          },
+          {
+            "id": "lime",
+            "name": "limes",
+            "qty": 3
+          },
+          {
+            "id": "spring-onion",
+            "name": "spring onions",
+            "qty": 1,
+            "unit": "bunch",
+            "prep": "thinly sliced"
+          },
+          {
+            "id": "rice",
+            "name": "rice",
+            "qty": 6,
+            "unit": "dl",
+            "fromPantry": true
+          },
+          {
+            "id": "oil",
+            "name": "cooking oil",
+            "qty": 2,
+            "unit": "tbsp",
+            "fromPantry": true
+          },
+          {
+            "id": "salt",
+            "name": "salt",
+            "fromPantry": true
+          }
+        ],
+        "steps": [
+          {
+            "id": "cut-beef",
+            "kind": "prep",
+            "text": "Cut the beef into 4 cm cubes and salt well.",
+            "uses": [
+              {
+                "ingredient": "beef",
+                "becomes": "beef cubes"
+              },
+              {
+                "ingredient": "salt"
+              }
+            ],
+            "minutes": 6
+          },
+          {
+            "id": "brown",
+            "kind": "cook",
+            "text": "Heat the oil in the pot on high and brown the beef in three batches, turning when it releases, until deep brown. Lift out onto a plate.",
+            "uses": [
+              {
+                "ingredient": "oil"
+              },
+              {
+                "ingredient": "beef",
+                "becomes": "browned beef"
+              }
+            ],
+            "minutes": 3,
+            "timer": {
+              "minutes": 15,
+              "upTo": 18,
+              "label": "Browning"
+            },
+            "passive": true,
+            "after": [
+              "cut-beef"
+            ],
+            "heat": "high"
+          },
+          {
+            "id": "chop",
+            "kind": "prep",
+            "text": "Chop the onions, grate the garlic and ginger and cut the carrots.",
+            "uses": [
+              {
+                "ingredient": "onion",
+                "becomes": "chopped onion"
+              },
+              {
+                "ingredient": "garlic",
+                "becomes": "grated garlic"
+              },
+              {
+                "ingredient": "ginger",
+                "becomes": "grated ginger"
+              },
+              {
+                "ingredient": "carrot",
+                "becomes": "carrot chunks"
+              }
+            ],
+            "minutes": 12
+          },
+          {
+            "id": "garnish",
+            "kind": "prep",
+            "text": "Slice the spring onions and cut the limes into wedges. Keep them in the fridge until serving.",
+            "uses": [
+              {
+                "ingredient": "spring-onion"
+              },
+              {
+                "ingredient": "lime"
+              }
+            ],
+            "minutes": 4
+          },
+          {
+            "id": "fry",
+            "kind": "cook",
+            "text": "Turn the heat to medium and fry the onion, garlic and ginger in the same pot, scraping up the brown bits, until soft, about 6 minutes.",
+            "uses": [
+              {
+                "ingredient": "onion"
+              },
+              {
+                "ingredient": "garlic"
+              },
+              {
+                "ingredient": "ginger"
+              }
+            ],
+            "minutes": 6,
+            "after": [
+              "chop",
+              "brown"
+            ],
+            "heat": "medium"
+          },
+          {
+            "id": "spice",
+            "kind": "cook",
+            "text": "Add the tomato paste, star anise, cinnamon and paprika and fry until the paste is dark red and the spices smell strongly, about 3 minutes.",
+            "uses": [
+              {
+                "ingredient": "tomato-paste"
+              },
+              {
+                "ingredient": "anise"
+              },
+              {
+                "ingredient": "cinnamon"
+              },
+              {
+                "ingredient": "paprika"
+              }
+            ],
+            "minutes": 3,
+            "after": [
+              "fry"
+            ],
+            "heat": "medium"
+          },
+          {
+            "id": "stew",
+            "kind": "simmer",
+            "text": "Return the browned beef, add the fish sauce, soy and 8 dl water, bring to the boil and simmer under a lid on low until the beef is nearly tender, about 1 hour 15 minutes.",
+            "uses": [
+              {
+                "ingredient": "beef"
+              },
+              {
+                "ingredient": "fish-sauce"
+              },
+              {
+                "ingredient": "soy"
+              }
+            ],
+            "minutes": 3,
+            "timer": {
+              "minutes": 75,
+              "upTo": 90,
+              "label": "Beef stew"
+            },
+            "passive": true,
+            "after": [
+              "spice"
+            ],
+            "heat": "low"
+          },
+          {
+            "id": "carrots",
+            "kind": "simmer",
+            "text": "Add the carrots, stir and simmer on low for about 20 minutes, then leave them simmering while the rice cooks.",
+            "uses": [
+              {
+                "ingredient": "carrot"
+              }
+            ],
+            "minutes": 2,
+            "timer": {
+              "minutes": 20,
+              "label": "Carrots"
+            },
+            "passive": true,
+            "after": [
+              "stew"
+            ],
+            "heat": "low"
+          },
+          {
+            "id": "rice",
+            "kind": "simmer",
+            "text": "Rinse the rice, cook with 9 dl water and a pinch of salt, covered on low, until the water is absorbed. The carrots keep simmering until they are soft and the sauce has thickened.",
+            "uses": [
+              {
+                "ingredient": "rice"
+              },
+              {
+                "ingredient": "salt"
+              }
+            ],
+            "minutes": 3,
+            "timer": {
+              "minutes": 14,
+              "upTo": 16,
+              "label": "Rice"
+            },
+            "passive": true,
+            "after": [
+              "carrots"
+            ],
+            "heat": "low"
+          },
+          {
+            "id": "serve",
+            "kind": "serve",
+            "text": "Season the stew with salt and the juice of 1 lime, then serve over the rice with spring onion and lime wedges.",
+            "uses": [
+              {
+                "ingredient": "lime"
+              },
+              {
+                "ingredient": "spring-onion"
+              },
+              {
+                "ingredient": "salt"
+              }
+            ],
+            "minutes": 2,
+            "after": [
+              "rice",
+              "garnish"
+            ]
+          }
+        ],
+        "notes": "Even better the next day. Freezes well without the rice."
+      },
+      "fromText": false
+    },
+    {
+      "name": "Smoky chicken tinga tacos on corn tortillas with red cabbage slaw",
+      "portions": 6,
+      "recipe": {
+        "name": "Smoky chicken tinga tacos on corn tortillas with red cabbage slaw",
+        "servings": 6,
+        "summary": "Shredded smoky tomato chicken in gluten free tortillas with crunchy slaw and lime",
+        "equipment": [
+          "large pan with lid",
+          "dry frying pan"
+        ],
+        "ingredients": [
+          {
+            "id": "chicken",
+            "name": "chicken thigh fillets",
+            "qty": 700,
+            "unit": "g"
+          },
+          {
+            "id": "onion",
+            "name": "yellow onions",
+            "qty": 2,
+            "prep": "sliced"
+          },
+          {
+            "id": "garlic",
+            "name": "garlic cloves",
+            "qty": 4,
+            "prep": "grated",
+            "fromPantry": true
+          },
+          {
+            "id": "tomato-paste",
+            "name": "tomato paste",
+            "qty": 2,
+            "unit": "tbsp"
+          },
+          {
+            "id": "crushed",
+            "name": "crushed tomatoes",
+            "qty": 400,
+            "unit": "g",
+            "fromPantry": true
+          },
+          {
+            "id": "beans",
+            "name": "kidney beans",
+            "qty": 400,
+            "unit": "g",
+            "prep": "drained and rinsed",
+            "fromPantry": true
+          },
+          {
+            "id": "cumin",
+            "name": "ground cumin",
+            "qty": 2,
+            "unit": "tbsp"
+          },
+          {
+            "id": "oregano",
+            "name": "dried oregano",
+            "qty": 2,
+            "unit": "tbsp"
+          },
+          {
+            "id": "paprika",
+            "name": "paprika powder",
+            "qty": 3,
+            "unit": "tbsp",
+            "fromPantry": true
+          },
+          {
+            "id": "red-onion",
+            "name": "red onions",
+            "qty": 2,
+            "prep": "thinly sliced",
+            "group": "Slaw and pickle"
+          },
+          {
+            "id": "red-cabbage",
+            "name": "red cabbage",
+            "qty": 600,
+            "unit": "g",
+            "prep": "finely shredded",
+            "group": "Slaw and pickle"
+          },
+          {
+            "id": "lime",
+            "name": "limes",
+            "qty": 3
+          },
+          {
+            "id": "tortillas",
+            "name": "gluten free corn tortillas",
+            "qty": 2,
+            "unit": "packs",
+            "group": "To serve"
+          },
+          {
+            "id": "oil",
+            "name": "cooking oil",
+            "qty": 1,
+            "unit": "tbsp",
+            "fromPantry": true
+          },
+          {
+            "id": "salt",
+            "name": "salt",
+            "fromPantry": true
+          }
+        ],
+        "steps": [
+          {
+            "id": "onion",
+            "kind": "cook",
+            "text": "Heat the oil in the pan on medium and fry the sliced yellow onion and garlic until soft and golden, about 8 minutes.",
+            "uses": [
+              {
+                "ingredient": "onion"
+              },
+              {
+                "ingredient": "garlic"
+              },
+              {
+                "ingredient": "oil"
+              }
+            ],
+            "minutes": 3,
+            "timer": {
+              "minutes": 8,
+              "label": "Onion"
+            },
+            "passive": true,
+            "heat": "medium"
+          },
+          {
+            "id": "pickle",
+            "kind": "prep",
+            "text": "While the onion fries, mix the red onion with the juice of 1 lime and a pinch of salt and leave to pickle.",
+            "uses": [
+              {
+                "ingredient": "red-onion"
+              },
+              {
+                "ingredient": "lime",
+                "qty": 1
+              },
+              {
+                "ingredient": "salt"
+              }
+            ],
+            "minutes": 3
+          },
+          {
+            "id": "slaw",
+            "kind": "prep",
+            "text": "Still while the onion fries, toss the red cabbage with the juice of 1 lime and salt.",
+            "uses": [
+              {
+                "ingredient": "red-cabbage"
+              },
+              {
+                "ingredient": "lime",
+                "qty": 1
+              }
+            ],
+            "minutes": 6
+          },
+          {
+            "id": "paste",
+            "kind": "cook",
+            "text": "Add the tomato paste, cumin, oregano and paprika and fry until the paste is dark, about 2 minutes.",
+            "uses": [
+              {
+                "ingredient": "tomato-paste"
+              },
+              {
+                "ingredient": "cumin"
+              },
+              {
+                "ingredient": "oregano"
+              },
+              {
+                "ingredient": "paprika"
+              }
+            ],
+            "minutes": 3,
+            "after": [
+              "onion"
+            ],
+            "heat": "medium"
+          },
+          {
+            "id": "simmer",
+            "kind": "simmer",
+            "text": "Add the chicken whole, the crushed tomatoes, the beans, 2 dl water and salt. Cover and simmer on low until the chicken falls apart when pressed, about 25 minutes.",
+            "uses": [
+              {
+                "ingredient": "chicken"
+              },
+              {
+                "ingredient": "crushed"
+              },
+              {
+                "ingredient": "beans"
+              },
+              {
+                "ingredient": "salt"
+              }
+            ],
+            "minutes": 2,
+            "timer": {
+              "minutes": 25,
+              "upTo": 30,
+              "label": "Chicken"
+            },
+            "passive": true,
+            "after": [
+              "paste"
+            ],
+            "heat": "low"
+          },
+          {
+            "id": "shred",
+            "kind": "prep",
+            "text": "Shred the chicken with two forks in the sauce and stir in the juice of the last lime. Season with salt.",
+            "uses": [
+              {
+                "ingredient": "chicken",
+                "becomes": "shredded chicken"
+              },
+              {
+                "ingredient": "lime",
+                "qty": 1
+              }
+            ],
+            "minutes": 4,
+            "after": [
+              "simmer"
+            ]
+          },
+          {
+            "id": "warm",
+            "kind": "cook",
+            "text": "Warm the tortillas in a dry frying pan on medium, about 30 seconds a side, and keep them wrapped in a cloth.",
+            "uses": [
+              {
+                "ingredient": "tortillas"
+              }
+            ],
+            "minutes": 6,
+            "after": [
+              "shred"
+            ],
+            "heat": "medium"
+          },
+          {
+            "id": "serve",
+            "kind": "serve",
+            "text": "Fill the tortillas with the chicken, slaw and pickled onion.",
+            "uses": [],
+            "minutes": 3,
+            "after": [
+              "warm",
+              "pickle",
+              "slaw"
+            ]
+          }
+        ],
+        "notes": "The chicken filling freezes well. Allow 2 tortillas per portion."
+      },
+      "fromText": false
+    },
+    {
+      "name": "Lemon salmon with roasted beetroot and potatoes, garlic yoghurt",
+      "portions": 6,
+      "recipe": {
+        "name": "Lemon salmon with roasted beetroot and potatoes, garlic yoghurt",
+        "servings": 6,
+        "summary": "Oven-roasted salmon and beetroot with a lemon and garlic yoghurt",
+        "equipment": [
+          "2 baking trays"
+        ],
+        "ingredients": [
+          {
+            "id": "salmon",
+            "name": "frozen salmon fillets, Omega",
+            "qty": 1000,
+            "unit": "g",
+            "prep": "thawed"
+          },
+          {
+            "id": "beetroot",
+            "name": "beetroot",
+            "qty": 1000,
+            "unit": "g",
+            "prep": "peeled, in 2 cm wedges"
+          },
+          {
+            "id": "potatoes",
+            "name": "potatoes",
+            "qty": 900,
+            "unit": "g",
+            "prep": "in 2 cm pieces",
+            "fromPantry": true
+          },
+          {
+            "id": "garlic",
+            "name": "garlic cloves",
+            "qty": 3,
+            "prep": "grated",
+            "fromPantry": true
+          },
+          {
+            "id": "lemon",
+            "name": "lemons",
+            "qty": 2
+          },
+          {
+            "id": "yoghurt",
+            "name": "Greek yoghurt",
+            "qty": 4,
+            "unit": "dl"
+          },
+          {
+            "id": "oil",
+            "name": "oil",
+            "qty": 3,
+            "unit": "tbsp",
+            "fromPantry": true
+          },
+          {
+            "id": "salt",
+            "name": "salt",
+            "fromPantry": true
+          }
+        ],
+        "steps": [
+          {
+            "id": "preheat",
+            "kind": "preheat",
+            "text": "Heat the oven to 225°C fan.",
+            "uses": [],
+            "minutes": 1,
+            "timer": {
+              "minutes": 15,
+              "label": "Oven 225°C"
+            },
+            "passive": true,
+            "oven": {
+              "celsius": 225,
+              "fan": true
+            }
+          },
+          {
+            "id": "veg",
+            "kind": "prep",
+            "text": "Peel the beetroot and cut into wedges, cut the potatoes into pieces. Toss both on the trays with oil and salt.",
+            "uses": [
+              {
+                "ingredient": "beetroot",
+                "becomes": "beetroot wedges"
+              },
+              {
+                "ingredient": "potatoes",
+                "becomes": "potato pieces"
+              },
+              {
+                "ingredient": "oil"
+              },
+              {
+                "ingredient": "salt"
+              }
+            ],
+            "minutes": 12
+          },
+          {
+            "id": "sauce",
+            "kind": "prep",
+            "text": "While the oven finishes heating, stir the yoghurt with the grated garlic, the juice of one lemon and salt. Taste and add more garlic or lemon if you want it sharper.",
+            "uses": [
+              {
+                "ingredient": "yoghurt"
+              },
+              {
+                "ingredient": "garlic"
+              },
+              {
+                "ingredient": "lemon",
+                "qty": 1
+              }
+            ],
+            "minutes": 5
+          },
+          {
+            "id": "roast",
+            "kind": "bake",
+            "text": "Roast the vegetables until tender with golden edges.",
+            "uses": [
+              {
+                "ingredient": "beetroot"
+              },
+              {
+                "ingredient": "potatoes"
+              }
+            ],
+            "minutes": 2,
+            "timer": {
+              "minutes": 30,
+              "upTo": 35,
+              "label": "Vegetables"
+            },
+            "passive": true,
+            "after": [
+              "preheat",
+              "veg"
+            ],
+            "oven": {
+              "celsius": 225,
+              "fan": true
+            }
+          },
+          {
+            "id": "salmon-prep",
+            "kind": "prep",
+            "text": "Pat the salmon dry, salt it and slice the other lemon.",
+            "uses": [
+              {
+                "ingredient": "salmon"
+              },
+              {
+                "ingredient": "lemon",
+                "qty": 1
+              }
+            ],
+            "minutes": 4
+          },
+          {
+            "id": "salmon-bake",
+            "kind": "bake",
+            "text": "Lay the salmon with lemon slices on the trays among the vegetables and roast until it flakes easily.",
+            "uses": [
+              {
+                "ingredient": "salmon"
+              },
+              {
+                "ingredient": "lemon"
+              }
+            ],
+            "minutes": 2,
+            "timer": {
+              "minutes": 10,
+              "upTo": 12,
+              "label": "Salmon"
+            },
+            "passive": true,
+            "after": [
+              "roast",
+              "salmon-prep"
+            ],
+            "oven": {
+              "celsius": 225,
+              "fan": true
+            }
+          },
+          {
+            "id": "serve",
+            "kind": "serve",
+            "text": "Serve the salmon with the vegetables and the garlic yoghurt.",
+            "uses": [],
+            "minutes": 2,
+            "after": [
+              "salmon-bake",
+              "sauce"
+            ]
+          }
+        ],
+        "notes": "The salmon offer is 3 for 179 with max 1 purchase, so the second pack may cost the regular price. Beetroot keeps well for lunches. The garlic gets stronger in the fridge after a day."
+      },
+      "fromText": false
+    }
+  ]
+}
