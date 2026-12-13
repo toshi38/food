@@ -10,7 +10,7 @@
         "summary": "Fragrant Vietnamese beef stew with star anise, ginger and carrots",
         "equipment": [
           "large heavy pot",
-          "saucepan with lid"
+          "rice cooker"
         ],
         "ingredients": [
           {
@@ -30,7 +30,7 @@
             "id": "garlic",
             "name": "garlic cloves",
             "qty": 5,
-            "prep": "grated",
+            "prep": "pressed",
             "fromPantry": true
           },
           {
@@ -71,10 +71,23 @@
           },
           {
             "id": "soy",
-            "name": "Mrs Chang soy sauce",
+            "name": "Mrs Chang soy sauce (light)",
             "qty": 2,
             "unit": "tbsp",
             "fromPantry": true
+          },
+          {
+            "id": "dark-soy",
+            "name": "Pearl River Bridge mushroom soy sauce (dark)",
+            "qty": 1,
+            "unit": "tbsp",
+            "fromPantry": true
+          },
+          {
+            "id": "fond",
+            "name": "beef fond, gluten free",
+            "qty": 2,
+            "unit": "tbsp"
           },
           {
             "id": "carrot",
@@ -159,7 +172,7 @@
           {
             "id": "chop",
             "kind": "prep",
-            "text": "Chop the onions, grate the garlic and ginger and cut the carrots.",
+            "text": "Chop the onions, press the garlic, grate the ginger and cut the carrots.",
             "uses": [
               {
                 "ingredient": "onion",
@@ -167,7 +180,7 @@
               },
               {
                 "ingredient": "garlic",
-                "becomes": "grated garlic"
+                "becomes": "pressed garlic"
               },
               {
                 "ingredient": "ginger",
@@ -243,7 +256,7 @@
           {
             "id": "stew",
             "kind": "simmer",
-            "text": "Return the browned beef, add the fish sauce, soy and 8 dl water, bring to the boil and simmer under a lid on low until the beef is nearly tender, about 1 hour 15 minutes.",
+            "text": "Return the browned beef, add the fish sauce, the light and dark soy, the fond and 8 dl water, bring to the boil and simmer under a lid on low until the beef is nearly tender, about 1 hour 15 minutes.",
             "uses": [
               {
                 "ingredient": "beef"
@@ -253,6 +266,12 @@
               },
               {
                 "ingredient": "soy"
+              },
+              {
+                "ingredient": "dark-soy"
+              },
+              {
+                "ingredient": "fond"
               }
             ],
             "minutes": 3,
@@ -270,7 +289,7 @@
           {
             "id": "carrots",
             "kind": "simmer",
-            "text": "Add the carrots, stir and simmer on low for about 20 minutes, then leave them simmering while the rice cooks.",
+            "text": "Add the carrots, stir and simmer on low until they are soft and the sauce has thickened, 30 to 35 minutes.",
             "uses": [
               {
                 "ingredient": "carrot"
@@ -278,7 +297,8 @@
             ],
             "minutes": 2,
             "timer": {
-              "minutes": 20,
+              "minutes": 30,
+              "upTo": 35,
               "label": "Carrots"
             },
             "passive": true,
@@ -290,7 +310,7 @@
           {
             "id": "rice",
             "kind": "simmer",
-            "text": "Rinse the rice, cook with 9 dl water and a pinch of salt, covered on low, until the water is absorbed. The carrots keep simmering until they are soft and the sauce has thickened.",
+            "text": "Rinse the rice and put it in the rice cooker with 9 dl water and a pinch of salt. Start it: it looks after itself and keeps the rice warm until the stew is done.",
             "uses": [
               {
                 "ingredient": "rice"
@@ -301,15 +321,10 @@
             ],
             "minutes": 3,
             "timer": {
-              "minutes": 14,
-              "upTo": 16,
-              "label": "Rice"
+              "minutes": 30,
+              "label": "Rice cooker"
             },
-            "passive": true,
-            "after": [
-              "carrots"
-            ],
-            "heat": "low"
+            "passive": true
           },
           {
             "id": "serve",
@@ -328,6 +343,7 @@
             ],
             "minutes": 2,
             "after": [
+              "carrots",
               "rice",
               "garnish"
             ]
@@ -365,7 +381,7 @@
             "id": "garlic",
             "name": "garlic cloves",
             "qty": 4,
-            "prep": "grated",
+            "prep": "pressed",
             "fromPantry": true
           },
           {
@@ -653,7 +669,7 @@
             "id": "garlic",
             "name": "garlic cloves",
             "qty": 3,
-            "prep": "grated",
+            "prep": "pressed",
             "fromPantry": true
           },
           {
@@ -722,7 +738,7 @@
           {
             "id": "sauce",
             "kind": "prep",
-            "text": "While the oven finishes heating, stir the yoghurt with the grated garlic, the juice of one lemon and salt. Taste and add more garlic or lemon if you want it sharper.",
+            "text": "While the oven finishes heating, stir the yoghurt with the pressed garlic, the juice of one lemon and salt. Taste and add more garlic or lemon if you want it sharper.",
             "uses": [
               {
                 "ingredient": "yoghurt"
