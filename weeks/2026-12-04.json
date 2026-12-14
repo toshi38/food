@@ -287,6 +287,26 @@
             "heat": "low"
           },
           {
+            "id": "rice",
+            "kind": "simmer",
+            "text": "Rinse the rice and put it in the rice cooker with 9 dl water and a pinch of salt. Start it: it looks after itself and keeps the rice warm until you serve.",
+            "uses": [
+              {
+                "ingredient": "rice"
+              },
+              {
+                "ingredient": "salt"
+              }
+            ],
+            "minutes": 3,
+            "timer": {
+              "minutes": 30,
+              "label": "Rice cooker"
+            },
+            "passive": true,
+            "keepsWarm": true
+          },
+          {
             "id": "carrots",
             "kind": "simmer",
             "text": "Add the carrots, stir and simmer on low until they are soft and the sauce has thickened, 30 to 35 minutes.",
@@ -306,25 +326,6 @@
               "stew"
             ],
             "heat": "low"
-          },
-          {
-            "id": "rice",
-            "kind": "simmer",
-            "text": "Rinse the rice and put it in the rice cooker with 9 dl water and a pinch of salt. Start it: it looks after itself and keeps the rice warm until the stew is done.",
-            "uses": [
-              {
-                "ingredient": "rice"
-              },
-              {
-                "ingredient": "salt"
-              }
-            ],
-            "minutes": 3,
-            "timer": {
-              "minutes": 30,
-              "label": "Rice cooker"
-            },
-            "passive": true
           },
           {
             "id": "serve",
